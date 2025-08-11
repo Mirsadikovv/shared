@@ -6,10 +6,10 @@ import (
 	"log"
 	"os"
 
-	"git.sriss.uz/shared/shared_service/chromium"
-	"git.sriss.uz/shared/shared_service/logger"
-	"git.sriss.uz/shared/shared_service/response"
-	"git.sriss.uz/shared/shared_service/sharedutil"
+	"github.com/Mirsadikovv/shared/chromium"
+	"github.com/Mirsadikovv/shared/logger"
+	"github.com/Mirsadikovv/shared/response"
+	"github.com/Mirsadikovv/shared/sharedutil"
 	"github.com/labstack/echo/v4"
 	"github.com/xuri/excelize/v2"
 )

@@ -1,9 +1,9 @@
 package middleware
 
 import (
-	"git.sriss.uz/shared/shared_service/jwt"
-	"git.sriss.uz/shared/shared_service/redis"
-	"git.sriss.uz/shared/shared_service/response"
+	"github.com/Mirsadikovv/shared/jwt"
+	"github.com/Mirsadikovv/shared/redis"
+	"github.com/Mirsadikovv/shared/response"
 	"github.com/labstack/echo/v4"
 )
 

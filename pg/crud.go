@@ -1,8 +1,8 @@
 package pg
 
 import (
-	"git.sriss.uz/shared/shared_service/request"
-	"git.sriss.uz/shared/shared_service/response"
+	"github.com/Mirsadikovv/shared/request"
+	"github.com/Mirsadikovv/shared/response"
 	"gorm.io/gorm"
 )
 
