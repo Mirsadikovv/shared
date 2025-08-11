@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"gitea.avtomig.uz/shared/shared_service/sharedutil"
-	"gitea.avtomig.uz/shared/shared_service/version/parser"
+	"github.com/Mirsadikovv/shared/sharedutil"
+	"github.com/Mirsadikovv/shared/version/parser"
 )
 
 func main() {
