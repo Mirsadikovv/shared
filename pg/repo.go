@@ -3,8 +3,8 @@ package pg
 import (
 	"math"
 
-	"github.com/Mirsadikovv/shared/request"
-	"github.com/Mirsadikovv/shared/response"
+	"github.com/mirsadikovgo/shared/request"
+	"github.com/mirsadikovgo/shared/response"
 	"gorm.io/gorm"
 )
 

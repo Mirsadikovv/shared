@@ -4,9 +4,9 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/Mirsadikovv/shared/jwt"
-	"github.com/Mirsadikovv/shared/redis"
 	"github.com/labstack/echo/v4"
+	"github.com/mirsadikovgo/shared/jwt"
+	"github.com/mirsadikovgo/shared/redis"
 	"gorm.io/gorm"
 )
 

@@ -1,10 +1,10 @@
 package middleware
 
 import (
-	"github.com/Mirsadikovv/shared/jwt"
-	"github.com/Mirsadikovv/shared/redis"
-	"github.com/Mirsadikovv/shared/response"
 	"github.com/labstack/echo/v4"
+	"github.com/mirsadikovgo/shared/jwt"
+	"github.com/mirsadikovgo/shared/redis"
+	"github.com/mirsadikovgo/shared/response"
 )
 
 type AuthEchoMiddleware[U jwt.IUser[T, E, K], T echo.Context, E, K any] struct {

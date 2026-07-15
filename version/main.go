@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/Mirsadikovv/shared/sharedutil"
-	"github.com/Mirsadikovv/shared/version/parser"
+	"github.com/mirsadikovgo/shared/sharedutil"
+	"github.com/mirsadikovgo/shared/version/parser"
 )
 
 func main() {

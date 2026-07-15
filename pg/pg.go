@@ -5,7 +5,7 @@ import (
 	"log"
 	"sync"
 
-	"github.com/Mirsadikovv/shared/sharedutil"
+	"github.com/mirsadikovgo/shared/sharedutil"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 )

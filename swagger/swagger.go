@@ -11,8 +11,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/Mirsadikovv/shared/sharedutil"
 	"github.com/labstack/echo/v4"
+	"github.com/mirsadikovgo/shared/sharedutil"
 )
 
 //go:embed swagger-ui

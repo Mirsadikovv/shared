@@ -1,6 +1,6 @@
 package request
 
-import "github.com/Mirsadikovv/shared/response"
+import "github.com/mirsadikovgo/shared/response"
 
 func (r *request[T]) OK(data ...any) error {
 	return response.Response(r.ctx).OK(data...)
